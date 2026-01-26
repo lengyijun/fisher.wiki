@@ -2,7 +2,8 @@ If you are still use https://github.com/jorgebucaran/fisher
 
 Here is some notes:
 
-- # Best practise of `~/.config/fish/fish_plugins`
+# Best practise of `~/.config/fish/fish_plugins`
+
 - Never edit `~/.config/fish/fish_plugins` manually
         - `~/.config/fish/fish_plugins` is just a copy of variable `fisher_plugins`
         - Always use `fisher install`/`fisher uninstall`/`fisher update` to manipulate plugins
